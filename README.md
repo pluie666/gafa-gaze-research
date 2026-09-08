@@ -23,3 +23,7 @@ See [V3 experiment guide](V3_GUIDE_CN.md) for the split, ablation, training, res
 
 Legacy modules remain for reference. Use the documented V3 entry points for new experiments; not all legacy paths support Lightning 2.x.
 Synthetic tests do not replace cloud end-to-end validation.
+
+## Unified evaluation
+
+See [统一评估说明](UNIFIED_EVAL_CN.md) for a fixed-batch comparison of official GAFA, HBNet head direction, and V3. The pinned upstream snapshot retains its license and forward semantics; both official batch-mean and frame-weighted metrics are reported.

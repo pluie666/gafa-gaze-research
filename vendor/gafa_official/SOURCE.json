@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/kyotovision-public/dynamic-3d-gaze-from-afar",
+  "revision": "c999927e19282e873379bd80656dc01fdee52055",
+  "files": {
+    "models/gazenet.py": {
+      "upstream_sha256": "5a65e67d9ce56401b51ab7302c1b07b1a19e95488f3df683105fbfe46df11aac"
+    },
+    "models/hbnet.py": {
+      "upstream_sha256": "ab14666caa2d40c9213b6f47a28635decc07e225d7493db10806535e8f21bfc4"
+    },
+    "models/utils.py": {
+      "upstream_sha256": "fc9cf1b6e23f9138b197416407fbffca4a5fd86a17ebfdb803f413e19b6dc87d"
+    },
+    "models/loss.py": {
+      "upstream_sha256": "2d39cf9d3d0dfe81000be3fb73a6a5bc3bf0f63ba0cbd6679fbb2bde31d7abbe"
+    },
+    "dataloader/gafa.py": {
+      "upstream_sha256": "6639957b80b501749e22bff30b1185197c96268af31f46231636e891a6cbbb3c"
+    },
+    "eval.py": {
+      "upstream_sha256": "13eb8660c1392339811dfefb645af384a1c03c9b29c6320b456c246cc72e4bd3"
+    },
+    "LICENSE": {
+      "upstream_sha256": "8f7fb9b9ef6fa199d235af1a89fa77521dcef253d9997455cffdb242497b3b84"
+    }
+  },
+  "adaptation": "Only absolute import prefixes changed to vendor.gafa_official; computation unchanged."
+}
